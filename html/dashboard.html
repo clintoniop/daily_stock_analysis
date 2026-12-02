@@ -344,7 +344,7 @@ body.layout-edit .ttl-edit:hover{color:var(--accent)}
 <header class="topbar">
 <div class="brand">
 <h1>模擬交易儀錶板 — V7</h1>
-<div class="header"><span id="nowclock">現在: --:--:--</span>　<span id="clock">更新: 12/2 13:32:04</span><span id="pubclock">｜夜間更新 指標 12/3 00:22</span><span id="ntpoff"><span style="color:#8b95a3">｜時鐘偏差 0.09 秒</span></span>
+<div class="header"><span id="nowclock">現在: --:--:--</span>　<span id="clock">更新: 12/2 13:32:04</span><span id="pubclock">｜夜間更新 領先大盤 12/3 00:41</span><span id="ntpoff"><span style="color:#8b95a3">｜時鐘偏差 0.09 秒</span></span>
  | <span style="color:#808a99">⛔ kill_switch: OFF (模擬)</span></div>
 </div>
 <div class="summary">
@@ -355,7 +355,7 @@ body.layout-edit .ttl-edit:hover{color:var(--accent)}
 </div>
 </header>
 <nav class="dashnav">
-  <a href="#c-index">大盤監控</a><a href="#c-flow">資金流向</a><a href="#c-market">預測推薦</a><a href="#c-ind">指標</a><a href="#c-quote">報價</a><a href="#c-nvlink">輝達連動</a><a href="#c-trades">交易紀錄</a><a href="strategy_board.html" id="nav-strategy" title="今日策略狀態總表（本機頁）" hidden>策略總表 ↗</a>
+  <a href="#c-index">大盤監控</a><a href="#c-flow">資金流向</a><a href="#c-market">預測推薦</a><a href="#c-ind">指標</a><a href="#c-quote">報價</a><a href="#c-nvlink">輝達連動</a><a href="#c-rs">領先大盤</a><a href="#c-trades">交易紀錄</a><a href="strategy_board.html" id="nav-strategy" title="今日策略狀態總表（本機頁）" hidden>策略總表 ↗</a>
   <button type="button" id="dash-layout-btn" title="版面配置：拖曳移動卡片、調整寬度、改標題">⚙ 版面</button>
 </nav>
 <script>/*NAV-STRATEGY-GATE*/(function(){var el=document.getElementById('nav-strategy');if(!el)return;var h=location.hostname||'';if(h.indexOf('github')>=0)return;el.hidden=false;})()/*END-NAV-STRATEGY-GATE*/</script>
@@ -690,6 +690,16 @@ body.layout-edit .ttl-edit:hover{color:var(--accent)}
 </table></div>
 </details>
 <div class="nvl-s">β＝輝達前一晚漲跌 1%，它隔天平均跟著漲跌幾 %（看「會跌多少」用這欄）；扣費半後接近 0＝跟的是整個半導體、不是輝達。相關 120 天誤差約 ±0.16，名次只看大概；2019～2025 歷史上這種連動幾乎都在開盤跳空就反應完、開盤到收盤≈0（研究 nvda_corr_20261114）。只當風險參考，不是進出場訊號。</div>
+</div>
+  <div class="card" id="c-rs">
+<style>#c-rs{grid-column:1/-1}#c-rs .rs-w{overflow-x:auto}#c-rs td,#c-rs th{white-space:nowrap}#c-rs .rs-s{font-size:12px;color:#8b95a3;margin:4px 0}#c-rs .rs-lim{color:#e8a33a;font-weight:600}#c-rs .rs-warn{color:#e8a33a}</style>
+<h2>領先大盤（今天＋前20日都贏）<span style="font-size:11px;color:#8b95a3"> 12/2 收盤</span></h2>
+<div class="rs-s">大盤 今天 −0.69%（永豐）｜共 58 檔符合，只列前 20 名｜候選 172 檔（20 日均量 ≥1,000 張、前20日贏大盤；大盤前20日 −4.07%，到 12/1）｜價格：永豐 105 檔＋證交所 67 檔</div>
+<div class="rs-w"><table>
+<tr><th>標的</th><th>現價</th><th>今天%</th><th>今天領先</th><th>前20日%</th><th>前20日領先</th><th>20日均量(張)</th><th>標註</th></tr>
+<tr class="rs-r"><td>6140 訊達</td><td>38.25</td><td>+9.91%</td><td>+10.61</td><td>+54.67%</td><td>+58.74</td><td>3,648</td><td><span class=rs-lim>接近漲停</span></td></tr><tr class="rs-r"><td>2471 資通</td><td>74.80</td><td>+3.31%</td><td>+4.01</td><td>+45.24%</td><td>+49.31</td><td>12,416</td><td></td></tr><tr class="rs-r"><td>5457 宣德</td><td>32.70</td><td>+9.92%</td><td>+10.61</td><td>+38.69%</td><td>+42.77</td><td>4,753</td><td><span class=rs-lim>接近漲停</span></td></tr><tr class="rs-r"><td>8099 大世科</td><td>186.50</td><td>+5.37%</td><td>+6.06</td><td>+31.60%</td><td>+35.67</td><td>2,368</td><td></td></tr><tr class="rs-r"><td>6925 意藍</td><td>141.50</td><td>+9.69%</td><td>+10.38</td><td>+25.85%</td><td>+29.93</td><td>5,792</td><td><span class=rs-lim>接近漲停</span></td></tr><tr class="rs-r"><td>8415 大國鋼</td><td>49.70</td><td>+9.96%</td><td>+10.65</td><td>+24.86%</td><td>+28.94</td><td>3,362</td><td><span class=rs-lim>接近漲停</span></td></tr><tr class="rs-r"><td>3685 元創精密</td><td>30.60</td><td>+1.49%</td><td>+2.19</td><td>+23.57%</td><td>+27.64</td><td>2,114</td><td></td></tr><tr class="rs-r"><td>1476 儒鴻</td><td>385.00</td><td>−0.52%</td><td>+0.18</td><td>+23.44%</td><td>+27.52</td><td>3,369</td><td></td></tr><tr class="rs-r"><td>7767 仁大資訊</td><td>66.20</td><td>+2.00%</td><td>+2.70</td><td>+22.22%</td><td>+26.30</td><td>2,078</td><td></td></tr><tr class="rs-r"><td>6150 撼訊</td><td>80.90</td><td>+1.00%</td><td>+1.69</td><td>+20.81%</td><td>+24.89</td><td>2,889</td><td></td></tr><tr class="rs-r"><td>5490 同亨</td><td>28.60</td><td>+2.51%</td><td>+3.20</td><td>+20.78%</td><td>+24.85</td><td>1,078</td><td></td></tr><tr class="rs-r"><td>2313 華通</td><td>226.00</td><td>+1.57%</td><td>+2.27</td><td>+19.62%</td><td>+23.70</td><td>33,850</td><td></td></tr><tr class="rs-r"><td>6690 安碁資訊</td><td>232.00</td><td>+1.98%</td><td>+2.67</td><td>+19.42%</td><td>+23.50</td><td>1,502</td><td></td></tr><tr class="rs-r"><td>1477 聚陽</td><td>249.00</td><td>+2.26%</td><td>+2.95</td><td>+19.36%</td><td>+23.44</td><td>2,716</td><td></td></tr><tr class="rs-r"><td>3023 信邦</td><td>278.50</td><td>+1.46%</td><td>+2.15</td><td>+15.58%</td><td>+19.65</td><td>1,609</td><td></td></tr><tr class="rs-r"><td>6443 元晶</td><td>28.85</td><td>+9.90%</td><td>+10.60</td><td>+14.63%</td><td>+18.70</td><td>23,904</td><td><span class=rs-lim>接近漲停</span></td></tr><tr class="rs-r"><td>4576 大銀微系統</td><td>223.00</td><td>+6.19%</td><td>+6.88</td><td>+10.24%</td><td>+14.31</td><td>1,737</td><td></td></tr><tr class="rs-r"><td>2485 兆赫</td><td>36.25</td><td>+4.02%</td><td>+4.71</td><td>+8.74%</td><td>+12.81</td><td>4,217</td><td></td></tr><tr class="rs-r"><td>8089 康全電訊</td><td>30.90</td><td>+0.82%</td><td>+1.51</td><td>+7.54%</td><td>+11.62</td><td>3,199</td><td></td></tr><tr class="rs-r"><td>4533 協易機</td><td>33.55</td><td>+10.00%</td><td>+10.69</td><td>+7.39%</td><td>+11.47</td><td>6,443</td><td><span class=rs-lim>接近漲停</span></td></tr>
+</table></div>
+<div class="rs-s">只顯示、不是買進訊號：本機回測「今天贏大盤」隔天開盤買、當沖每筆扣成本約 −0.5%（xq_beat_index_20261110）。前20日不含今天、大盤前20日用報酬指數（含息）；今天漲幅對參考價、大盤今天用加權指數；今天漲幅 ≥9.5% 標註接近漲停。</div>
 </div>
   
   <div class="card full" id="c-news">
