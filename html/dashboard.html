@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="zh-TW">
-<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="rt-status" content="live"><meta name="rt-updated-at" content="2026-12-04T08:50:51.571892+08:00"><meta name="dash-build" content="32965372af1f">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="rt-status" content="live"><meta name="rt-updated-at" content="2026-12-04T08:51:02.370041+08:00"><meta name="dash-build" content="32965372af1f">
 <title>模擬交易儀錶板 — V7</title>
 <meta name="dash-theme" content="v2">
 <style>
@@ -344,7 +344,7 @@ body.layout-edit .ttl-edit:hover{color:var(--accent)}
 <header class="topbar">
 <div class="brand">
 <h1>模擬交易儀錶板 — V7</h1>
-<div class="header"><span id="nowclock">現在: --:--:--</span>　<span id="clock">更新: 12/4 08:50:51</span><span id="pubclock"></span><span id="ntpoff"><span style="color:#8b95a3">｜時鐘偏差 0.28 秒</span></span>
+<div class="header"><span id="nowclock">現在: --:--:--</span>　<span id="clock">更新: 12/4 08:51:02</span><span id="pubclock"></span><span id="ntpoff"><span style="color:#8b95a3">｜時鐘偏差 0.24 秒</span></span>
  | <span style="color:#808a99">⛔ kill_switch: OFF (模擬)</span></div>
 </div>
 <div class="summary">
@@ -540,12 +540,8 @@ body.layout-edit .ttl-edit:hover{color:var(--accent)}
 </div>
   <div class="card" id="c-rs">
 <style>#c-rs{grid-column:1/-1}#c-rs .rs-w{overflow-x:auto}#c-rs td,#c-rs th{white-space:nowrap}#c-rs .rs-s{font-size:12px;color:#8b95a3;margin:4px 0}#c-rs .rs-lim{color:#e8a33a;font-weight:600}#c-rs .rs-warn{color:#e8a33a}</style>
-<h2>領先大盤（今天＋前20日都贏）<span style="font-size:11px;color:#8b95a3"> 12/3 收盤</span></h2>
-<div class="rs-s">大盤 今天 +2.11%（永豐）｜共 75 檔符合，只列前 20 名｜候選 144 檔（20 日均量 ≥1,000 張、前20日贏大盤；大盤前20日 −3.94%，到 12/2）｜價格：永豐 88 檔＋證交所 56 檔</div>
-<div class="rs-w"><table>
-<tr><th>標的</th><th>現價</th><th>今天%</th><th>今天領先</th><th>前20日%</th><th>前20日領先</th><th>20日均量(張)</th><th>標註</th></tr>
-<tr class="rs-r"><td>6140 訊達</td><td>39.45</td><td>+3.14%</td><td>+1.03</td><td>+54.55%</td><td>+58.49</td><td>4,140</td><td></td></tr><tr class="rs-r"><td>7765 中華資安</td><td>369.00</td><td>+9.99%</td><td>+7.88</td><td>+42.77%</td><td>+46.71</td><td>2,953</td><td><span class=rs-lim>接近漲停</span></td></tr><tr class="rs-r"><td>6614 資拓宏宇</td><td>54.80</td><td>+9.82%</td><td>+7.71</td><td>+42.57%</td><td>+46.52</td><td>2,778</td><td><span class=rs-lim>接近漲停</span></td></tr><tr class="rs-r"><td>2471 資通</td><td>82.20</td><td>+9.89%</td><td>+7.79</td><td>+42.48%</td><td>+46.42</td><td>13,660</td><td><span class=rs-lim>接近漲停</span></td></tr><tr class="rs-r"><td>2355 敬鵬</td><td>76.70</td><td>+9.89%</td><td>+7.78</td><td>+41.30%</td><td>+45.24</td><td>45,205</td><td><span class=rs-lim>接近漲停</span></td></tr><tr class="rs-r"><td>3715 定穎投控</td><td>172.00</td><td>+6.17%</td><td>+4.07</td><td>+40.87%</td><td>+44.81</td><td>21,372</td><td></td></tr><tr class="rs-r"><td>3491 昇達科</td><td>1795.00</td><td>+9.79%</td><td>+7.68</td><td>+33.47%</td><td>+37.41</td><td>2,531</td><td><span class=rs-lim>接近漲停</span></td></tr><tr class="rs-r"><td>8099 大世科</td><td>191.50</td><td>+2.68%</td><td>+0.57</td><td>+29.97%</td><td>+33.91</td><td>2,642</td><td></td></tr><tr class="rs-r"><td>6190 萬泰科</td><td>79.20</td><td>+10.00%</td><td>+7.89</td><td>+26.09%</td><td>+30.04</td><td>6,846</td><td><span class=rs-lim>接近漲停</span></td></tr><tr class="rs-r"><td>2313 華通</td><td>235.50</td><td>+4.20%</td><td>+2.10</td><td>+23.84%</td><td>+27.78</td><td>38,248</td><td></td></tr><tr class="rs-r"><td>3661 世芯-KY</td><td>4200.00</td><td>+6.87%</td><td>+4.76</td><td>+23.58%</td><td>+27.53</td><td>3,865</td><td></td></tr><tr class="rs-r"><td>6690 安碁資訊</td><td>255.00</td><td>+9.91%</td><td>+7.81</td><td>+22.75%</td><td>+26.70</td><td>1,659</td><td><span class=rs-lim>接近漲停</span></td></tr><tr class="rs-r"><td>1477 聚陽</td><td>265.00</td><td>+6.43%</td><td>+4.32</td><td>+22.36%</td><td>+26.30</td><td>2,856</td><td></td></tr><tr class="rs-r"><td>9933 中鼎</td><td>61.40</td><td>+4.78%</td><td>+2.67</td><td>+22.21%</td><td>+26.15</td><td>21,848</td><td></td></tr><tr class="rs-r"><td>6108 競國</td><td>38.85</td><td>+9.90%</td><td>+7.79</td><td>+22.11%</td><td>+26.05</td><td>5,974</td><td><span class=rs-lim>接近漲停</span></td></tr><tr class="rs-r"><td>5490 同亨</td><td>29.60</td><td>+3.50%</td><td>+1.39</td><td>+20.68%</td><td>+24.62</td><td>1,252</td><td></td></tr><tr class="rs-r"><td>2413 環科</td><td>60.40</td><td>+3.07%</td><td>+0.97</td><td>+19.59%</td><td>+23.54</td><td>12,063</td><td></td></tr><tr class="rs-r"><td>2453 凌群</td><td>65.70</td><td>+5.12%</td><td>+3.01</td><td>+18.60%</td><td>+22.54</td><td>2,966</td><td></td></tr><tr class="rs-r"><td>4576 大銀微系統</td><td>228.00</td><td>+2.24%</td><td>+0.14</td><td>+14.95%</td><td>+18.89</td><td>1,999</td><td></td></tr><tr class="rs-r"><td>7767 仁大資訊</td><td>68.00</td><td>+2.72%</td><td>+0.61</td><td>+13.36%</td><td>+17.30</td><td>2,333</td><td></td></tr>
-</table></div>
+<h2>領先大盤（今天＋前20日都贏）<span style="font-size:11px;color:#8b95a3"> 12/4 08:50 盤前</span></h2>
+<div class="rs-s">盤前：今日候選 191 檔（20 日均量 ≥1,000 張、前20日贏大盤；大盤前20日 +1.13%，到 12/3），09:00 開盤後每分鐘排行。</div>
 <div class="rs-s">只顯示、不是買進訊號：本機回測「今天贏大盤」隔天開盤買、當沖每筆扣成本約 −0.5%（xq_beat_index_20261110）。前20日不含今天、大盤前20日用報酬指數（含息）；今天漲幅對參考價、大盤今天用加權指數；今天漲幅 ≥9.5% 標註接近漲停。</div>
 </div>
   
@@ -553,7 +549,7 @@ body.layout-edit .ttl-edit:hover{color:var(--accent)}
     <h2>國際快訊 (金十) <span style="font-size:11px;color:#8b95a3">— 關鍵字 ⚠️: 伊朗/川普/原油/戰爭/制裁/非農/財報…</span></h2>
     <table>
       <tr><th>時間</th><th>快訊</th></tr>
-      <tr><td style='white-space:nowrap'>08:39:33</td><td style='max-width:560px;' title='亚股
+      <tr><td style='white-space:nowrap'>08:40:45</td><td style='max-width:560px;' title='金十图示：2026年12月04日（周五）投机情绪指数'>金十图示：2026年12月04日（周五）投机情绪指数</td></tr><tr><td style='white-space:nowrap'>08:39:33</td><td style='max-width:560px;' title='亚股
 1. 中国上证综指12月3日（周四）收盘下跌3.73点，跌幅：0.1%，报3664.02点；
 2. 中国深证成指12月3日（周四）收盘下跌27.23点，跌幅：0.25%，报11035.2点；
 3. 中国沪深300指数12月3日（周四）收盘下跌16.16点，跌幅：0.4%，报4059.93点；
@@ -566,7 +562,7 @@ body.layout-edit .ttl-edit:hover{color:var(--accent)}
 4. 中国创业板指数12月3日（周四）收盘下跌19.79点，跌幅：0.8%，报2464.51点...</td></tr><tr><td style='white-space:nowrap'>08:37:26</td><td style='max-width:560px;' title='美国标准机构表示，各组织应“大力加快”向先进加密技术转型。'>美国标准机构表示，各组织应“大力加快”向先进加密技术转型。</td></tr><tr><td style='white-space:nowrap'>08:34:41</td><td style='max-width:560px;' title='日本10年期国债收益率上涨3.0个基点，至2.810%。'>日本10年期国债收益率上涨3.0个基点，至2.810%。</td></tr><tr><td style='white-space:nowrap'>08:32:11</td><td style='max-width:560px;' title='【消息人士：黄仁勋曾有可接触美国核机密的权限】金十数据12月4日讯，据CNN报道，多名消息人士透露，英伟达(NVDA.O)首席执行官黄仁勋于2019年获得美国能源部授予的高度受限安全许可，因此能够接触美国核机密。直到今年3月，他被任命为美国总统特朗普科学技术顾问委员会成员时，仍持有最高级别的安全许可。不过，据一名消息人士及另一名了解此事的人士透露，黄仁勋的安全许可目前已不再有效。第二名知情人士补充称，该许可近期已被撤销。黄仁勋周四在接受美国国会议员质询时表示，他“过去”曾获得过安全许可，以便进入'>【消息人士：黄仁勋曾有可接触美国核机密的权限】金十数据12月4日讯，据CNN报道，多名消息人士透露，英伟达(NVDA.O)首席执行官黄仁勋于2019年获得美国能源部授予的高度受限安全许可，因此能够接触美国核机密。直到今年3月，他被任命为美国总统特朗普科学技术顾问委员会成员时，仍持有最高级别的安全许可。不过，据一名消息人士及另一名了解此事的人士透露，黄仁勋的安全许可目前已不再有效。第二名知情人...</td></tr><tr><td style='white-space:nowrap'>08:29:37</td><td style='max-width:560px;' title='韩国KOSPI指数日内涨幅达2.00%。'>韩国KOSPI指数日内涨幅达2.00%。</td></tr><tr><td style='white-space:nowrap'>08:15:24</td><td style='max-width:560px;' title='1. 据Mysteel，截至12月3日当周，螺纹产量187.84万吨，较上周减少1.2万吨，降幅0.63%；社库297.82万吨，较上周减少4.96万吨，降幅1.64%；表需195.8万吨，较上周增加4.64万吨，增幅2.43%。
 2. 中钢协数据显示，11月下旬，21个城市5大品种钢材社会库存800万吨，环比减少8万吨，下降1.0%，库存连续5旬下降；比年初增加79万吨，上升11.0%；比上年同期减少33万吨，下降4.0%。
 3. 世界气象组织周四表示，自1950年有现代观测记录以来最强的一次'>1. 据Mysteel，截至12月3日当周，螺纹产量187.84万吨，较上周减少1.2万吨，降幅0.63%；社库297.82万吨，较上周减少4.96万吨，降幅1.64%；表需195.8万吨，较上周增加4.64万吨，增幅2.43%。
-2. 中钢协数据显示，11月下旬，21个城市5大品种钢材社会库存800万吨，环比减少8万吨，下降1.0%，库存连续5旬下降；比年初增加79万吨，上升11.0%；比...</td></tr><tr><td style='white-space:nowrap'>08:12:16</td><td style='max-width:560px;' title='沙特领导的联军称，胡塞武装对平民和民用设施的袭击将会受到严厉回应。'>沙特领导的联军称，胡塞武装对平民和民用设施的袭击将会受到严厉回应。</td></tr><tr><td style='white-space:nowrap'>08:11:22</td><td style='max-width:560px;' title='沙特领导的联军称，拦截了胡塞武装向利雅得发射的巡航导弹。'>沙特领导的联军称，拦截了胡塞武装向利雅得发射的巡航导弹。</td></tr>
+2. 中钢协数据显示，11月下旬，21个城市5大品种钢材社会库存800万吨，环比减少8万吨，下降1.0%，库存连续5旬下降；比年初增加79万吨，上升11.0%；比...</td></tr><tr><td style='white-space:nowrap'>08:12:16</td><td style='max-width:560px;' title='沙特领导的联军称，胡塞武装对平民和民用设施的袭击将会受到严厉回应。'>沙特领导的联军称，胡塞武装对平民和民用设施的袭击将会受到严厉回应。</td></tr>
     </table>
   </div>
   <div class="card full" id="c-positions">
