@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="zh-TW">
-<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="rt-status" content="live"><meta name="rt-updated-at" content="2026-12-30T08:50:02.291893+08:00"><meta name="dash-build" content="ba5f869c7208">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="rt-status" content="live"><meta name="rt-updated-at" content="2026-12-30T08:50:12.046497+08:00"><meta name="dash-build" content="ba5f869c7208">
 <title>模擬交易儀錶板 — V7</title>
 <meta name="dash-theme" content="v2">
 <style>
@@ -346,7 +346,7 @@ body.layout-edit .ttl-edit:hover{color:var(--accent)}
 <header class="topbar">
 <div class="brand">
 <h1>模擬交易儀錶板 — V7</h1>
-<div class="header"><span id="nowclock">現在: --:--:--</span>　<span id="clock">更新: 12/30 08:50:02</span><span id="pubclock"></span><span id="ntpoff"><span style="color:#8b95a3">｜時鐘偏差 0.48 秒</span></span>
+<div class="header"><span id="nowclock">現在: --:--:--</span>　<span id="clock">更新: 12/30 08:50:12</span><span id="pubclock"></span><span id="ntpoff"><span style="color:#8b95a3">｜時鐘偏差 0.47 秒</span></span>
  | <span style="color:#808a99">⛔ kill_switch: OFF (模擬)</span></div>
 </div>
 <div class="summary">
@@ -589,12 +589,8 @@ body.layout-edit .ttl-edit:hover{color:var(--accent)}
 </div>
   <div class="card" id="c-rs">
 <style>#c-rs{grid-column:1/-1}#c-rs .rs-w{overflow-x:auto}#c-rs td,#c-rs th{white-space:nowrap}#c-rs .rs-s{font-size:12px;color:#8b95a3;margin:4px 0}#c-rs .rs-lim{color:#e8a33a;font-weight:600}#c-rs .rs-warn{color:#e8a33a}</style>
-<h2>領先大盤（今天＋前20日都贏）<span style="font-size:11px;color:#8b95a3"> 12/29 收盤</span></h2>
-<div class="rs-s">大盤 今天 +2.43%（永豐）｜共 146 檔符合，只列前 20 名｜候選 290 檔（20 日均量 ≥1,000 張、前20日贏大盤；大盤前20日 −3.52%，到 12/28）｜價格：永豐 189 檔＋證交所 101 檔</div>
-<div class="rs-w"><table>
-<tr><th>標的</th><th>現價</th><th>今天%</th><th>今天領先</th><th>前20日%</th><th>前20日領先</th><th>20日均量(張)</th><th>標註</th></tr>
-<tr class="rs-r"><td>8272 全景軟體</td><td>228.00</td><td>+9.88%</td><td>+7.45</td><td>+169.48%</td><td>+173.00</td><td>1,238</td><td><span class=rs-lim>接近漲停</span></td></tr><tr class="rs-r"><td>7765 中華資安</td><td>707.00</td><td>+9.95%</td><td>+7.52</td><td>+120.58%</td><td>+124.10</td><td>12,406</td><td><span class=rs-lim>接近漲停</span></td></tr><tr class="rs-r"><td>6245 立端</td><td>165.50</td><td>+4.09%</td><td>+1.66</td><td>+117.51%</td><td>+121.03</td><td>12,741</td><td></td></tr><tr class="rs-r"><td>3529 力旺</td><td>3985.00</td><td>+4.18%</td><td>+1.75</td><td>+105.09%</td><td>+108.61</td><td>1,699</td><td></td></tr><tr class="rs-r"><td>6416 瑞祺電通</td><td>208.50</td><td>+7.20%</td><td>+4.77</td><td>+86.12%</td><td>+89.64</td><td>7,586</td><td></td></tr><tr class="rs-r"><td>5490 同亨</td><td>51.90</td><td>+9.96%</td><td>+7.53</td><td>+84.37%</td><td>+87.89</td><td>11,724</td><td><span class=rs-lim>接近漲停</span></td></tr><tr class="rs-r"><td>8234 新漢</td><td>83.10</td><td>+4.40%</td><td>+1.97</td><td>+80.09%</td><td>+83.61</td><td>7,077</td><td></td></tr><tr class="rs-r"><td>6690 安碁資訊</td><td>372.00</td><td>+9.90%</td><td>+7.47</td><td>+76.30%</td><td>+79.82</td><td>4,664</td><td><span class=rs-lim>接近漲停</span></td></tr><tr class="rs-r"><td>6231 系微</td><td>286.50</td><td>+6.90%</td><td>+4.47</td><td>+75.63%</td><td>+79.15</td><td>1,324</td><td></td></tr><tr class="rs-r"><td>7714 創泓科技</td><td>233.50</td><td>+5.90%</td><td>+3.47</td><td>+70.93%</td><td>+74.45</td><td>2,918</td><td></td></tr><tr class="rs-r"><td>6614 資拓宏宇</td><td>80.40</td><td>+9.99%</td><td>+7.56</td><td>+65.38%</td><td>+68.90</td><td>10,518</td><td><span class=rs-lim>接近漲停</span></td></tr><tr class="rs-r"><td>4576 大銀微系統</td><td>301.50</td><td>+5.05%</td><td>+2.62</td><td>+64.94%</td><td>+68.46</td><td>7,674</td><td></td></tr><tr class="rs-r"><td>4540 全球傳動</td><td>75.00</td><td>+4.31%</td><td>+1.88</td><td>+64.34%</td><td>+67.86</td><td>8,506</td><td></td></tr><tr class="rs-r"><td>3704 合勤控</td><td>56.00</td><td>+6.67%</td><td>+4.24</td><td>+59.09%</td><td>+62.61</td><td>25,812</td><td></td></tr><tr class="rs-r"><td>6166 凌華</td><td>140.50</td><td>+9.77%</td><td>+7.34</td><td>+59.01%</td><td>+62.52</td><td>4,019</td><td><span class=rs-lim>接近漲停</span></td></tr><tr class="rs-r"><td>3051 力特</td><td>26.80</td><td>+3.68%</td><td>+1.25</td><td>+55.72%</td><td>+59.24</td><td>7,659</td><td></td></tr><tr class="rs-r"><td>8050 廣積</td><td>78.50</td><td>+7.09%</td><td>+4.67</td><td>+49.90%</td><td>+53.41</td><td>6,669</td><td></td></tr><tr class="rs-r"><td>6907 雅特力-KY</td><td>156.00</td><td>+9.86%</td><td>+7.43</td><td>+49.47%</td><td>+52.99</td><td>1,046</td><td><span class=rs-lim>接近漲停</span></td></tr><tr class="rs-r"><td>3029 零壹</td><td>170.50</td><td>+3.96%</td><td>+1.53</td><td>+46.43%</td><td>+49.94</td><td>12,568</td><td></td></tr><tr class="rs-r"><td>6752 叡揚</td><td>121.00</td><td>+2.54%</td><td>+0.11</td><td>+44.61%</td><td>+48.12</td><td>1,545</td><td></td></tr>
-</table></div>
+<h2>領先大盤（今天＋前20日都贏）<span style="font-size:11px;color:#8b95a3"> 12/30 08:50 盤前</span></h2>
+<div class="rs-s">盤前：今日候選 311 檔（20 日均量 ≥1,000 張、前20日贏大盤；大盤前20日 −5.56%，到 12/29），09:00 開盤後每分鐘排行。</div>
 <div class="rs-s">只顯示、不是買進訊號：本機回測「今天贏大盤」隔天開盤買、當沖每筆扣成本約 −0.5%（xq_beat_index_20261110）。前20日不含今天、大盤前20日用報酬指數（含息）；今天漲幅對參考價、大盤今天用加權指數；今天漲幅 ≥9.5% 標註接近漲停。</div>
 </div>
   
